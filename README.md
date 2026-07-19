@@ -37,6 +37,13 @@ A business card that lights up when you tap it with your phone. No battery. It j
 | **C1** | 220nF Capacitor (0603) | C64705 |
 | **U2, U3, U4, U5** | Low VF Warm White LEDs (0603) | C965810 |
 | **R1, R2, R3, R4** | 220Ω Resistors (0603) | C2907014 |
+Costs are dependent on shipping location!
+
+## Steps to Reproduce
+
+If you want to customize/change the design of the PCB, download the files in the PCB folder and open in KiCad and change them!
+For manufacturing, download the gerbers.zip in the Production Folder and give them to the corresponding PCB manufacturer(JLCPCB)
+After you receive your PCBs, read below!
 
 ## Firmware / Programming
 
