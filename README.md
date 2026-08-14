@@ -1,7 +1,7 @@
 # NFC Business Card - PCB
 
 A business card that lights up when you tap it with your phone. No battery. It just steals power from the phone's NFC radio.
-
+## Built for Horizons Polaris Hack Club
 ## Features
 
 - **Energy Siphoning:** It harvests power directly from your phone's NFC field.
